@@ -1,4 +1,3 @@
-.env
 node_modules/
 **/*/node_modules/**/*
 
@@ -42,3 +41,4 @@ integration/cypress/videos
 temp_auto_push.bat
 temp_interactive_push.bat
 .gitignore
+config.bat
